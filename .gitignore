@@ -1,0 +1,17 @@
+# Big raw data files
+fraudTrain.csv
+creditcard.csv
+fraud_clean.csv
+creditcard_clean.csv
+
+# Virtual envs
+.venv/
+env/
+venv/
+
+# Python junk
+__pycache__/
+*.pyc
+
+# Streamlit / cache
+.streamlit/
